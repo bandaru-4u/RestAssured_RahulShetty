@@ -1,0 +1,23 @@
+{
+	"dashboard": {
+		"purchaseAmount": 910,
+		"website": "rahulshettyacademy.com"
+		},
+		"courses": [
+		{
+		"title": "Selenium",
+		"price": 50,
+		"copies": 5
+		},
+		{
+		"title": "Playwright",
+		"price": 40,
+		"copies": 4
+		},
+		{
+		"title": "RPA",
+		"price": 30,
+		"copies": 3
+		}
+		]
+	}	

@@ -1,0 +1,41 @@
+{
+"profile": {
+   "instructor":"Prasad",
+   "url":"rahulshettyacademy.com",
+   "services":"projectSupport",
+   "expertise":"Automation",
+   "courses":{
+      "webautomation":[
+         {
+            "courseTitle":"SeleniumWebDriverJava",
+            "price":50
+         },
+         {
+            "courseTitle":"Cypress",
+            "price":40
+         },
+         {
+            "courseTitle":"Playwight",
+            "price":30
+         }
+      ],      
+	  "api":[
+         {
+            "courseTitle":"RestAssured",
+            "price":90
+         },
+		 {
+            "courseTitle":"SoapUI",
+            "price":100
+         }
+      ], 
+	  "mobile":[
+         {
+            "courseTitle":"Appium",
+            "price":60
+         }
+      ]
+   },
+   "linkedin":"https://www.linkedin.com"
+}
+}
